@@ -9,12 +9,12 @@
 | DX-Ball (1996)
 | No
 | No
-| Requires 640x480x8bpp, issue #22
+| Game requires a lockable primary surface.
 |-
 | DX-Ball 2 (1998)
 | Yes
 | Yes (if window is moved by keyboard shortcuts)
-| Runs in windowed mode only and requires sound to be disabled (change config). Fullscreen mode requires 640x480x16bpp, issue #22
+| Requires sound to be disabled (change config).
 |-
 | Bruce Jenner's World Class Decathlon (1996)
 | Yes, but needs manual installation
@@ -29,12 +29,12 @@
 | Lego Island (1997)
 | No
 | No
-| Needs Direct3D. Even with that (d3d files placed in system32\wx86), the directx version check is buggy. With that patched out, config.exe crashes so can't get in game.
+| Needs Direct3D. Even with that (d3d files placed in system32\wx86), the directx version check is buggy. With that patched out, and config.exe set, the game still won't run, using checked directdraw reveals it's failing before it even tries to initialise Direct3D.
 |-
 | Sonic & Knuckles Collection (1997)
 | Yes
 | Yes
-| Windowed mode works. Fullscreen mode requires 320x240x8bpp, issue #22
+| Windowed and fullscreen mode works (fullscreen uses 320x240 letterboxed)
 |-
 | Sonic's Schoolhouse (1996)
 | Yes
