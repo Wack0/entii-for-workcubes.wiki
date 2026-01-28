@@ -1,0 +1,45 @@
+==Applications==
+Most x86 applications require SoftWindows 32/Wx86 to run on Windows NT 4.0 for PowerPC. For wider compatibility, the Microsoft Visual Basic 5.0 runtime should be installed after SoftWindows 32/Wx86.
+The entries below list the latest versions confirmed to run on NT4 PPC w/SP2, along with notes on functionality and known limitations.
+
+{| class="wikitable" border="1"
+!  Title/Version
+!  Runs?
+!  Functional?
+!  Additional information
+|-
+| 7-Zip v9.20
+| Yes
+| Yes
+| Toolbox buttons non functional. Hide them for better experience. 
+|-
+| Foxit PDF Reader v1.3 (0104)
+| Yes
+| Yes
+| Loads PDFs on limited hardware better than Adobe Acrobat Reader.
+|-
+| IrfanView v3.97
+| Yes
+| Yes
+| Last version that will run without issues.
+|-
+| mIRC v6.35
+| Yes
+| Untested
+| Useless without network drivers.
+|-
+| Metapad v3.51 LE
+| Yes
+| Yes
+| Version 3.60 LE loads, but the settings window does not open. Non‑LE versions do not work.
+|-
+| TED Notepad v5.4.2
+| Yes
+| Yes
+| Must use the Windows 9x package.
+|-
+| XVI32 v2.55
+| Yes
+| Yes
+| Hex Editor. 
+|}
