@@ -1,0 +1,43 @@
+=Games=
+
+{| class="wikitable" border="1"
+!  Title/Year
+!  Runs?
+!  Playable?
+!  Additional information
+|-
+| DX-Ball (1996)
+| No
+| No
+| Game requires a lockable primary surface.
+|-
+| DX-Ball 2 (1998)
+| Yes
+| Yes (if window is moved by keyboard shortcuts)
+| Requires sound to be disabled (change config).
+|-
+| Bruce Jenner's World Class Decathlon (1996)
+| Yes, but needs manual installation
+| Yes, but not all game modes have been tested
+| Installer is bugged and checks for win95 only, but if the files are manually copied the game seems to work
+|-
+| Microsoft Flight Simulator for Windows 95 (1996)
+| Yes
+| Gets in game but some game modes may crash?
+| Got a crash when trying to play the tutorial.
+|-
+| Lego Island (1997)
+| No
+| No
+| Needs Direct3D. Even with that (d3d files placed in system32\wx86), the directx version check is buggy. With that patched out, and config.exe set, the game still won't run, using checked directdraw reveals it's failing before it even tries to initialise Direct3D.
+|-
+| Sonic & Knuckles Collection (1997)
+| Yes
+| Yes
+| Windowed and fullscreen mode works (fullscreen uses 320x240 letterboxed)
+|-
+| Sonic's Schoolhouse (1996)
+| Yes
+| Yes
+| Tested on gamecube with expected loading lag.
+|}
