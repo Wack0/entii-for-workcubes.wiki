@@ -1,8 +1,11 @@
-=Applications=
-To receive wider compatibility with x86 applications, install the Microsoft Visual Basic 5.0 runtime after adding SoftWindows 32/Wx86. The entries below list the latest versions confirmed to run on NT4 PPC w/SP2.
+__NOTOC__
 
-==Education==
-===Language Learning===
+To improve compatibility with x86 software, install the Microsoft Visual Basic 5.0 runtime after adding SoftWindows 32.
+
+The entries below list the latest versions confirmed to run on NT4 PPC with SP2. For x86 software tested under Wx86, refer to the separate compatibility list.
+
+=Education=
+'''Language Learning'''
 {| class="wikitable" border="1"
 !  Title/Version
 !  Runs?
@@ -14,7 +17,7 @@ To receive wider compatibility with x86 applications, install the Microsoft Visu
 | Yes
 | Japanese kanji learning application. Tested on Wii.
 |}
-===References===
+'''References'''
 {| class="wikitable" border="1"
 !  Title/Version
 !  Runs?
@@ -26,8 +29,8 @@ To receive wider compatibility with x86 applications, install the Microsoft Visu
 | Yes
 | Offline Wiki reader. Tested on Wii.
 |}
-==File Management==
-===Archive Managers===
+=File Management=
+'''Archive Managers'''
 {| class="wikitable" border="1"
 !  Title/Version
 !  Runs?
@@ -39,7 +42,7 @@ To receive wider compatibility with x86 applications, install the Microsoft Visu
 | Partial
 | Toolbox buttons non functional. Hide them for better experience.
 |}
-===File Managers===
+'''File Managers'''
 {| class="wikitable" border="1"
 !  Title/Version
 !  Runs?
@@ -51,7 +54,7 @@ To receive wider compatibility with x86 applications, install the Microsoft Visu
 | Yes
 | Version 7.02a causes a blue screen. Tested on Wii.
 |}
-===Text Editors===
+'''Text Editors'''
 {| class="wikitable" border="1"
 !  Title/Version
 !  Runs?
@@ -73,8 +76,8 @@ To receive wider compatibility with x86 applications, install the Microsoft Visu
 | Yes
 | Tested on Wii.
 |}
-==Graphics==
-===Image Editors===
+=Graphics=
+'''Image Editors'''
 {| class="wikitable" border="1"
 !  Title/Version
 !  Runs?
@@ -86,7 +89,7 @@ To receive wider compatibility with x86 applications, install the Microsoft Visu
 | Yes
 | Tested on Wii.
 |}
-===Image Viewers===
+'''Image Viewers'''
 {| class="wikitable" border="1"
 !  Title/Version
 !  Runs?
@@ -98,7 +101,7 @@ To receive wider compatibility with x86 applications, install the Microsoft Visu
 | Yes
 | Tested on Wii.
 |}
-===Modelling===
+'''Modelling'''
 {| class="wikitable" border="1"
 !  Title/Version
 !  Runs?
@@ -115,8 +118,8 @@ To receive wider compatibility with x86 applications, install the Microsoft Visu
 | Yes
 | Tested on Wii.
 |}
-==Home & Lifestyle==
-===Cooking & Recipe Managers===
+=Home & Lifestyle=
+'''Cooking & Recipe Managers'''
 {| class="wikitable" border="1"
 !  Title/Version
 !  Runs?
@@ -128,7 +131,7 @@ To receive wider compatibility with x86 applications, install the Microsoft Visu
 | Yes
 | Tested on Wii.
 |}
-===Desktop Toys & Virtual Pets===
+'''Desktop Toys & Virtual Pets'''
 {| class="wikitable" border="1"
 !  Title/Version
 !  Runs?
@@ -140,8 +143,8 @@ To receive wider compatibility with x86 applications, install the Microsoft Visu
 | Yes
 | Tested on Wii.
 |}
-==Internet==
-===Browsers===
+=Internet=
+'''Browsers'''
 {| class="wikitable" border="1"
 !  Title/Version
 !  Runs?
@@ -153,7 +156,7 @@ To receive wider compatibility with x86 applications, install the Microsoft Visu
 | Yes
 | Setup refuses to run. Install on another PC or under Wine, then copy the installed files over manually.
 |}
-===IRC===
+'''IRC'''
 {| class="wikitable" border="1"
 !  Title/Version
 !  Runs?
@@ -165,8 +168,8 @@ To receive wider compatibility with x86 applications, install the Microsoft Visu
 | Untested
 | Useless without network drivers.
 |}
-==Multimedia==
-===Audio Editors===
+=Multimedia=
+'''Audio Editors'''
 {| class="wikitable" border="1"
 !  Title/Version
 !  Runs?
@@ -183,7 +186,7 @@ To receive wider compatibility with x86 applications, install the Microsoft Visu
 | Untested
 | Needs a sound card driver for further testing.
 |}
-===Players===
+'''Players'''
 {| class="wikitable" border="1"
 !  Title/Version
 !  Runs?
@@ -200,8 +203,8 @@ To receive wider compatibility with x86 applications, install the Microsoft Visu
 | Yes
 | Tested on Wii.
 |}
-==Office==
-===Document Viewers===
+=Office=
+'''Document Viewers'''
 {| class="wikitable" border="1"
 !  Title/Version
 !  Runs?
@@ -213,7 +216,7 @@ To receive wider compatibility with x86 applications, install the Microsoft Visu
 | Yes
 | Loads PDFs on limited hardware better than Adobe Acrobat Reader.
 |}
-===Office Suites===
+'''Office Suites'''
 {| class="wikitable" border="1"
 !  Title/Version
 !  Runs?
@@ -225,8 +228,8 @@ To receive wider compatibility with x86 applications, install the Microsoft Visu
 | Yes
 | Works as long as you don't install Java components.
 |}
-==Programming==
-===Hex Editors===
+=Programming=
+'''Hex Editors'''
 {| class="wikitable" border="1"
 !  Title/Version
 !  Runs?
@@ -238,8 +241,8 @@ To receive wider compatibility with x86 applications, install the Microsoft Visu
 | Yes
 | Tested on Wii.
 |}
-==System Utilities==
-===Desktop Tweaks===
+=System Utilities=
+'''Desktop Tweaks'''
 {| class="wikitable" border="1"
 !  Title/Version
 !  Runs?
@@ -251,7 +254,7 @@ To receive wider compatibility with x86 applications, install the Microsoft Visu
 | Yes
 | Removes the colored block behind the file names of your desktop.
 |}
-===Disc Image Tools===
+'''Disc Image Tools'''
 {| class="wikitable" border="1"
 !  Title/Version
 !  Runs?
@@ -263,7 +266,7 @@ To receive wider compatibility with x86 applications, install the Microsoft Visu
 | Yes
 | Tested on Wii.
 |}
-===File Verification===
+'''File Verification'''
 {| class="wikitable" border="1"
 !  Title/Version
 !  Runs?
@@ -275,7 +278,7 @@ To receive wider compatibility with x86 applications, install the Microsoft Visu
 | Partial
 | The “Browse” button causes it to hang. Dragging a file into the window works normally and will generate the MD5 hash without issues.
 |}
-===Shell Replacements===
+'''Shell Replacements'''
 {| class="wikitable" border="1"
 !  Title/Version
 !  Runs?
@@ -286,48 +289,4 @@ To receive wider compatibility with x86 applications, install the Microsoft Visu
 | Yes
 | No
 | Installs successfully, but LiteStep displays repeated “This image could not be loaded…” error dialogs on startup. Once dismissed, they do not reappear, but the issue occurs every launch and significantly impacts usability.
-|}
-
-=Games=
-
-{| class="wikitable" border="1"
-!  Title/Year
-!  Runs?
-!  Playable?
-!  Additional information
-|-
-| DX-Ball (1996)
-| No
-| No
-| Game requires a lockable primary surface.
-|-
-| DX-Ball 2 (1998)
-| Yes
-| Yes (if window is moved by keyboard shortcuts)
-| Requires sound to be disabled (change config).
-|-
-| Bruce Jenner's World Class Decathlon (1996)
-| Yes, but needs manual installation
-| Yes, but not all game modes have been tested
-| Installer is bugged and checks for win95 only, but if the files are manually copied the game seems to work
-|-
-| Microsoft Flight Simulator for Windows 95 (1996)
-| Yes
-| Gets in game but some game modes may crash?
-| Got a crash when trying to play the tutorial.
-|-
-| Lego Island (1997)
-| No
-| No
-| Needs Direct3D. Even with that (d3d files placed in system32\wx86), the directx version check is buggy. With that patched out, and config.exe set, the game still won't run, using checked directdraw reveals it's failing before it even tries to initialise Direct3D.
-|-
-| Sonic & Knuckles Collection (1997)
-| Yes
-| Yes
-| Windowed and fullscreen mode works (fullscreen uses 320x240 letterboxed)
-|-
-| Sonic's Schoolhouse (1996)
-| Yes
-| Yes
-| Tested on gamecube with expected loading lag.
 |}
