@@ -28,6 +28,11 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 | Yes
 | Yes
 | Offline Wiki reader. Tested on Wii.
+|-
+| World Book 1998 Multimedia Encyclopedia
+| Yes
+| Yes
+| Runs smoothly. Tested on Wii.
 |}
 =File Management=
 '''Archive Managers'''
@@ -60,6 +65,11 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 !  Runs?
 !  Functional?
 !  Additional information
+|-
+| DIZzy v1.12
+| Yes
+| Yes
+| Text Editor for DIZ, NFO and other ASCII-extended text files. Works with drag-and-drop, file associations, and command line.
 |-
 | Metapad v3.51 LE
 | Yes
@@ -193,7 +203,7 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 !  Functional?
 !  Additional information
 |-
-| QuickTime 2.12
+| QuickTime 2.1.2 59
 | Yes
 | Yes
 | Tested on Wii.
@@ -210,6 +220,11 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 !  Runs?
 !  Functional?
 !  Additional information
+|-
+| Adobe Acrobat Reader v5.1.0
+| Yes
+| Yes
+| Loads PDFs.
 |-
 | Foxit PDF Reader v1.3 (0104)
 | Yes
@@ -272,6 +287,21 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 !  Runs?
 !  Functional?
 !  Additional information
+|-
+| dsCRC v1.01
+| Yes
+| Yes
+| CRC verification for a file that can either be run from the command line or via Drag-and-drop.
+|-
+| dsMD5 v1.02
+| Yes
+| Yes
+| MD5 verification for a file that can either be run from the command line or via Drag-and-drop.
+|-
+| dsSHA v1.02
+| Yes
+| Yes
+| SHA-1 verification for a file that can either be run from the command line or via Drag-and-drop.
 |-
 | WinMD5 v1.20
 | Yes
