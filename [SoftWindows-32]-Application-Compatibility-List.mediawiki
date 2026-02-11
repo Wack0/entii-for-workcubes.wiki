@@ -2,7 +2,24 @@ __NOTOC__
 
 To improve compatibility with x86 software, install the Microsoft Visual Basic 5.0 runtime after adding SoftWindows 32.
 
+When testing x86 software, you may encounter a ‘Setup requires a different version of Windows’ block; this is just a Win9x‑targeting check and can usually be bypassed by running the installer through Wine or on another Windows machine and copying the installed program back to NT4, though this does not guarantee it will run. 
+
 The entries below list the latest versions confirmed to run on NT4 PPC with SP2. For x86 software tested under Wx86, refer to the separate compatibility list.
+
+'''Compatibility Symbol Legend'''
+{| class="wikitable" border="1"
+! Symbol
+! Meaning
+|-
+| ✔
+| Works normally
+|-
+| ~
+| Works with issues
+|-
+| ✖
+| Does not work
+|}
 
 =Education=
 '''Language Learning'''
@@ -13,8 +30,8 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 !  Additional information
 |-
 | Kanji Gold v2.10
-| Yes
-| Yes
+| ✔
+| ✔
 | Japanese kanji learning application. Tested on Wii.
 |}
 '''References'''
@@ -25,13 +42,13 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 !  Additional information
 |-
 | WikiTaxi v1.3.0
-| Yes
-| Yes
+| ✔
+| ✔
 | Offline Wiki reader. Tested on Wii.
 |-
 | World Book 1998 Multimedia Encyclopedia
-| Yes
-| Yes
+| ✔
+| ✔
 | Runs smoothly. Tested on Wii.
 |}
 =File Management=
@@ -43,9 +60,19 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 !  Additional information
 |-
 | 7-Zip v9.20
-| Yes
-| Partial
+| ✔
+| ~
 | Toolbox buttons non functional. Hide them for better experience.
+|-
+| WinRAR v2.80
+| ✔
+| ✔
+| Versions 3.00 and above trigger “File is valid, but for a different machine type” messages.
+|-
+| WinZip v9.0
+| ✔
+| ~
+| Installs and runs, but has persistent nagware until you register.
 |}
 '''File Managers'''
 {| class="wikitable" border="1"
@@ -55,8 +82,8 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 !  Additional information
 |-
 | Total Commander v6.56
-| Yes
-| Yes
+| ✔
+| ✔
 | Version 7.02a causes a blue screen. Tested on Wii.
 |}
 '''Text Editors'''
@@ -67,24 +94,54 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 !  Additional information
 |-
 | DIZzy v1.12
-| Yes
-| Yes
+| ✔
+| ✔
 | Text Editor for DIZ, NFO and other ASCII-extended text files. Works with drag-and-drop, file associations, and command line.
 |-
+| JWPce v1.34
+| ✔
+| ✔
+| Japanese text editor; romaji input with kana/kanji conversion (“ra”→ら, “ki”→木).
+|-
+| KeyNote v1.6.5
+| ✔
+| ~
+| The toolbar icons don’t appear, but you can hide the toolbar for a smoother experience.
+|-
 | Metapad v3.51 LE
-| Yes
-| Yes
+| ✔
+| ✔
 | Version 3.60 LE loads, but the settings window does not open. Non‑LE versions do not work.
 |-
+| Programmer's File Editor v1.01
+| ✔
+| ✔
+| Tested on Wii.
+|-
 | TED Notepad v5.4.2
-| Yes
-| Yes
+| ✔
+| ✔
 | Must use the Windows 9x package version.
 |-
-| Vim v6.4
-| Yes
-| Yes
+| Textpad v3.2.11
+| ✔
+| ✔
 | Tested on Wii.
+|-
+| TreePad v2.3.5a
+| ✔
+| ✔
+| v2.6.5F throws 'Access violation' notices. Tested on Wii.
+|-
+| Vim v6.4
+| ✔
+| ✔
+| Tested on Wii.
+|-
+| WinVi v2.97
+| ✔
+| ✔
+| v2.98+ drop support for NT4 & require Windows 2000. Tested on Wii.
 |}
 =Graphics=
 '''Image Editors'''
@@ -95,9 +152,19 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 !  Additional information
 |-
 | Paint Shop Pro v4.15
-| Yes
-| Yes
+| ✔
+| ✔
 | Tested on Wii.
+|-
+| Ulead PhotoImpact 3.02 SE
+| ✔
+| ✔
+| Tested on Wii.
+|-
+| Ulead PhotoImpact 4.2
+| ✔
+| ✔
+| Setup won’t run; install on another PC or under Wine and copy the files over. Last working version as PhotoImpact 5 won't launch due to missing ordinals.
 |}
 '''Image Viewers'''
 {| class="wikitable" border="1"
@@ -107,8 +174,8 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 !  Additional information
 |-
 | IrfanView v3.97
-| Yes
-| Yes
+| ✔
+| ✔
 | Tested on Wii.
 |}
 '''Modelling'''
@@ -119,14 +186,36 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 !  Additional information
 |-
 | Blender v2.28
-| Yes
-| Yes
+| ✔
+| ✔
 | Tested on Wii.
 |-
+| Bryce 2
+| ✔
+| ✔
+| Setup won’t run; install on another PC or under Wine and copy the files over. The CD must be mounted to complete registration. Rendering is slow on weaker hardware.
+|-
+| Bryce 3D (Demo)
+| ✔
+| ✔
+| Same as Bryce 2; identical setup requirements and limitations. Last working version as Bryce 4 and beyond require Service Pack 3.
+|-
 | MilkShape 3D v1.1.1
-| Yes
-| Yes
+| ✔
+| ✔
 | Tested on Wii.
+|}
+'''Multimedia Authoring'''
+{| class="wikitable" border="1"
+!  Title/Version
+!  Runs?
+!  Functional?
+!  Additional information
+|-
+| GIF Construction Set (1995)
+| ✔
+| ✔
+| Will get prompted to register since it's shareware.
 |}
 =Home & Lifestyle=
 '''Cooking & Recipe Managers'''
@@ -137,8 +226,8 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 !  Additional information
 |-
 | Now You're Cooking! v5.19
-| Yes
-| Yes
+| ✔
+| ✔
 | Tested on Wii.
 |}
 '''Desktop Toys & Virtual Pets'''
@@ -149,8 +238,8 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 !  Additional information
 |-
 | Felix I
-| Yes
-| Yes
+| ✔
+| ✔
 | Tested on Wii.
 |}
 =Internet=
@@ -161,10 +250,26 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 !  Functional?
 !  Additional information
 |-
+|-
 | Netscape Communicator v4.80
-| Yes
-| Yes
+| ✔
+| ✔
 | Setup refuses to run. Install on another PC or under Wine, then copy the installed files over manually.
+|-
+| Opera v7.54u2
+| ✔
+| ✔
+| Installs and runs fine; the last usable browser for this environment.
+|-
+| Opera 8.54
+| ✔
+| ~
+| Installs and runs despite showing a USER.EXE ‘invalid NT image’ error during setup, which can be safely dismissed.
+|-
+| Opera 9.64
+| ✔
+| ✖
+| Installs and runs despite the USER.EXE error; warns about Msimg32.dll and uses significantly more memory. Not recommended for weak hardware.
 |}
 '''IRC'''
 {| class="wikitable" border="1"
@@ -174,8 +279,8 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 !  Additional information
 |-
 | mIRC v6.35
-| Yes
-| Untested
+| ✔
+| ?
 | Useless without network drivers.
 |}
 =Multimedia=
@@ -187,13 +292,13 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 !  Additional information
 |-
 | Audacity v1.2.6
-| Yes
-| Untested
+| ✔
+| ?
 | Needs a sound card driver for further testing.
 |-
 | GoldWave v4.12
-| Yes
-| Untested
+| ✔
+| ?
 | Needs a sound card driver for further testing.
 |}
 '''Players'''
@@ -204,14 +309,19 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 !  Additional information
 |-
 | QuickTime 2.1.2 59
-| Yes
-| Yes
+| ✔
+| ✔
 | Tested on Wii.
 |-
 | VLC 0.5.1
-| Yes
-| Yes
+| ✔
+| ✔
 | Tested on Wii.
+|-
+| WinAmp v2.5
+| ✔
+| ?
+| Needs a sound card driver for further testing.
 |}
 =Office=
 '''Document Viewers'''
@@ -222,13 +332,13 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 !  Additional information
 |-
 | Adobe Acrobat Reader v5.1.0
-| Yes
-| Yes
+| ✔
+| ✔
 | Loads PDFs.
 |-
 | Foxit PDF Reader v1.3 (0104)
-| Yes
-| Yes
+| ✔
+| ✔
 | Loads PDFs on limited hardware better than Adobe Acrobat Reader.
 |}
 '''Office Suites'''
@@ -239,8 +349,8 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 !  Additional information
 |-
 | StarOffice 5.0
-| Yes
-| Yes
+| ✔
+| ✔
 | Works as long as you don't install Java components.
 |}
 =Programming=
@@ -252,8 +362,8 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 !  Additional information
 |-
 | XVI32 v2.55
-| Yes
-| Yes
+| ✔
+| ✔
 | Tested on Wii.
 |}
 =System Utilities=
@@ -265,8 +375,8 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 !  Additional information
 |-
 | Transparent DeskTop (Oct. 1998 release)
-| Yes
-| Yes
+| ✔
+| ✔
 | Removes the colored block behind the file names of your desktop.
 |}
 '''Disc Image Tools'''
@@ -277,8 +387,8 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 !  Additional information
 |-
 | CDMage v1.02.1
-| Yes
-| Yes
+| ✔
+| ✔
 | Tested on Wii.
 |}
 '''File Verification'''
@@ -289,23 +399,23 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 !  Additional information
 |-
 | dsCRC v1.01
-| Yes
-| Yes
-| CRC verification for a file that can either be run from the command line or via Drag-and-drop.
+| ✔
+| ✔
+| CRC verification for a file that can either be run from the command line or via drag-and-drop.
 |-
 | dsMD5 v1.02
-| Yes
-| Yes
-| MD5 verification for a file that can either be run from the command line or via Drag-and-drop.
+| ✔
+| ✔
+| MD5 verification for a file that can either be run from the command line or via drag-and-drop.
 |-
 | dsSHA v1.02
-| Yes
-| Yes
-| SHA-1 verification for a file that can either be run from the command line or via Drag-and-drop.
+| ✔
+| ✔
+| SHA-1 verification for a file that can either be run from the command line or via drag-and-drop.
 |-
 | WinMD5 v1.20
-| Yes
-| Partial
+| ✔
+| ~
 | The “Browse” button causes it to hang. Dragging a file into the window works normally and will generate the MD5 hash without issues.
 |}
 '''Shell Replacements'''
@@ -316,7 +426,7 @@ The entries below list the latest versions confirmed to run on NT4 PPC with SP2.
 !  Additional information
 |-
 | LiteStep b24.5
-| Yes
-| No
+| ✔
+| ✖
 | Installs successfully, but LiteStep displays repeated “This image could not be loaded…” error dialogs on startup. Once dismissed, they do not reappear, but the issue occurs every launch and significantly impacts usability.
 |}
