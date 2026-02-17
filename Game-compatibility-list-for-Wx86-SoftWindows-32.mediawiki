@@ -39,5 +39,15 @@
 | Sonic's Schoolhouse (1996)
 | Yes
 | Yes
-| Tested on gamecube with expected loading lag.
+| Tested on GameCube with expected loading lag.
+|-
+| Sonic 3D Blast (1997)
+| No
+| No
+| Immediately exits out with a "Piracy check failed" error. Korama's ddraw.dll patches do not work at the time of writing this.
+|-
+| Sonic Robo Blast 2 - Demo v4.35 (2002)
+| Yes
+| Yes
+| Tested on vWii. It will run, as long as you specify "-nomouse" in the command prompt.
 |}
