@@ -1,432 +1,904 @@
 __NOTOC__
 
-To improve compatibility with x86 software, install the Microsoft Visual Basic 5.0 runtime after adding SoftWindows 32.
+To improve compatibility with x86 software, install the Microsoft Visual Basic 4, 5, and 6 runtimes after adding SoftWindows 32.
 
-When testing x86 software, you may encounter a ‘Setup requires a different version of Windows’ block; this is just a Win9x‑targeting check and can usually be bypassed by running the installer through Wine or on another Windows machine and copying the installed program back to NT4, though this does not guarantee it will run. 
+The entries below list the latest versions confirmed to run on NT4 PPC with SP2 on the Wii. Your program mileage may vary for the Gamecube, Wii U, compatible MaciNTosh hardware, and the DingusPPC-NT emulator. For x86 software tested under Wx86, refer to the separate compatibility list.
 
-The entries below list the latest versions confirmed to run on NT4 PPC with SP2. For x86 software tested under Wx86, refer to the separate compatibility list.
+== 0. Universal Workarounds & Definitions ==
 
-'''Compatibility Symbol Legend'''
+Before attempting installation, please note the two primary methods for bypassing x86-architecture blocks on NT4 PPC:
+
+* '''Forced x86 Installation:''' Many installers check the system architecture and fail on PPC. To bypass this, open the ''Control Panel'' > Click ''Add/Remove Programs'' > Check ''Force x86 Install/Uninstall'' > Click ''Browse''. Point it to the setup file; this forces the Wx86 (Intel Emulation) layer to handle the installer.
+* '''Manual Transfer:''' If the installer refuses to launch even with the ''Forced x86 Installation'' option enabled, then install the software on a standard x86 Windows PC (or via Wine), and copy the resulting folder directly to the NT4 PPC drive. This does '''NOT''' guarantee compatibility as some programs will flat-out refuse to work or have issues running.
+
+'''"Runs?" Symbol Legend'''
 {| class="wikitable" border="1"
-! Symbol
-! Meaning
+! Symbol !! Meaning !! Information
 |-
-| ✔
-| Works normally
+| ◎ || '''Native''' || The installer completes without issues, or the program is portable and launches natively.
 |-
-| ~
-| Works with issues
+| ○ || '''Workaround''' || Requires forced x86 installation via Control Panel or a Manual Transfer (copying an already installed folder from another PC).
 |-
-| ✖
-| Does not work
+| △ || '''Issues/Unstable''' || Installer triggers "Access Violation", "Invalid Machine Type", or other non-critical errors. Requires clicking "OK" to proceed. Run at your own risk.
+|-
+| × || '''Fatal/Incompatible''' || The installer and/or program fails to initialize. Forcing x86 installation will not resolve this.
 |}
 
-=Education=
-'''Language Learning'''
+'''"Functional?" Symbol Legend'''
 {| class="wikitable" border="1"
-!  Title/Version
-!  Runs?
-!  Functional?
-!  Additional information
+! Symbol !! Meaning !! Information
 |-
-| Kanji Gold v2.10
-| ✔
-| ✔
-| Japanese kanji learning application. Tested on Wii.
+| ○ || '''Perfect''' || Works exactly as intended. No noticeable graphical glitches or kernel errors during operation.
+|-
+| △ || '''Degraded''' || Usable, but hampered by non-critical error dialogs, UI glitches, or periodic instability.
+|-
+| × || '''Broken''' || Total failure. The program crashes on initialization, triggers a blocking system error, or refuses to launch.
 |}
-'''References'''
+
+= 1. Development & Workshop =
+
+== 1.1 Software & Installer Dev ==
 {| class="wikitable" border="1"
-!  Title/Version
-!  Runs?
-!  Functional?
-!  Additional information
+! Title/Version !! Runs? !! Functional? !! Additional Information
 |-
-| WikiTaxi v1.3.0
-| ✔
-| ✔
-| Offline Wiki reader. Tested on Wii.
+| Clickteam Install Creator v2.0 || ◎ || ○ || Creates professional software installation packages.
 |-
-| World Book 1998 Multimedia Encyclopedia
-| ✔
-| ✔
-| Runs smoothly. Tested on Wii.
+| HTML2EXE v2.2 (Demo) || ◎ || ○ || Converts HTML, JS, and CSS into standalone EXE files.
+|-
+| Inno Setup v1.2.16 || ◎ || ○ || 16-bit/Win3.1x compatibility version of the installer engine.
+|-
+| Inno Setup v4.2.7 || ◎ || ○ || Popular open-source script-driven installation system.
+|-
+| Setup2Go v1.9.11 || ◎ || ○ || Compact wizard-based installer creator.
+|-
+| Verge 2 || ◎ || △ || Classic RPG engine. Issue: Map rendering/logic breaks when moving long distances from the origin.
+|-
+| Verge 3 (2004-09-28) || ◎ || ○ || Final (known) stable iteration of the Verge RPG engine.
 |}
-=File Management=
-'''Archive Managers'''
+
+== 1.2 Web & HTML Tools ==
 {| class="wikitable" border="1"
-!  Title/Version
-!  Runs?
-!  Functional?
-!  Additional information
+! Title/Version !! Runs? !! Functional? !! Additional Information
 |-
-| 7-Zip v9.20
-| ✔
-| ~
-| Toolbox buttons non functional. Hide them for better experience.
+| Colorbox v2.2 || ◎ || ○ || Visual color picker for web design.
 |-
-| WinRAR v2.80
-| ✔
-| ✔
-| Versions 3.00 and above trigger “File is valid, but for a different machine type” messages.
+| HTML Image Page Builder v1.1 || ◎ || ○ || Automatically generates HTML gallery pages for images.
 |-
-| WinZip v9.0
-| ✔
-| ~
-| Installs and runs, but has persistent nagware until you register.
+| RGBtoHEX ver. 1.1a || ◎ || ○ || Utility to convert RGB values to Hexadecimal codes.
+|-
+| ReadableColorGen 1.0 || ◎ || ○ || Accessibility tool for testing text/background contrast.
+|-
+| Table2HTML v1.2 || ◎ || ○ || Converts CSV or spreadsheet data into HTML tables.
 |}
-'''File Managers'''
+
+== 1.3 Engineering & Analysis ==
 {| class="wikitable" border="1"
-!  Title/Version
-!  Runs?
-!  Functional?
-!  Additional information
+! Title/Version !! Runs? !! Functional? !! Additional Information
 |-
-| Total Commander v6.56
-| ✔
-| ✔
-| Version 7.02a causes a blue screen. Tested on Wii.
+| NES Sort v1.0 || ◎ || ○ || ROM management and sorting utility for NES.
+|-
+| NES Space Checker v1.3 || ◎ || ○ || Checks for free space/padding in NES ROM files.
+|-
+| PE Explorer v.1.0 beta || ○ || ○ || Portable Executable inspection and editing tool. Note: Requires forced x86 install via Control Panel.
+|-
+| Quake 3 Logfile Analyser v1.1 || ◎ || ○ || Parses and analyzes Quake III Arena match logs.
+|-
+| W32Dasm v8.93 || ◎ || ○ || Classic 32-bit disassembler and debugger.
 |}
-'''Text Editors'''
+
+== 1.4 Asset & Resource Extraction ==
 {| class="wikitable" border="1"
-!  Title/Version
-!  Runs?
-!  Functional?
-!  Additional information
+! Title/Version !! Runs? !! Functional? !! Additional Information
 |-
-| DIZzy v1.12
-| ✔
-| ✔
-| Text Editor for DIZ, NFO and other ASCII-extended text files. Works with drag-and-drop, file associations, and command line.
+| AviToSaturn || ◎ || ○ || Video conversion utility for Sega Saturn development.
 |-
-| JWPce v1.34
-| ✔
-| ✔
-| Japanese text editor; romaji input with kana/kanji conversion (“ra”→ら, “ki”→木).
+| PSXVideo 1.20 || ◎ || ○ || Extracts and plays STR video files from PlayStation discs.
 |-
-| KeyNote v1.6.5
-| ✔
-| ~
-| The toolbar icons don’t appear, but you can hide the toolbar for a smoother experience.
+| PSicture v1.01 || ◎ || ○ || Image scanner/ripper for PlayStation 1 TIM files.
 |-
-| Metapad v3.51 LE
-| ✔
-| ✔
-| Version 3.60 LE loads, but the settings window does not open. Non‑LE versions do not work.
+| Resource Hacker v3.2.0.28 || ◎ || ○ || Compiles, views, and modifies Win32 resources.
 |-
-| Programmer's File Editor v1.01
-| ✔
-| ✔
-| Tested on Wii.
-|-
-| TED Notepad v5.4.2
-| ✔
-| ✔
-| Must use the Windows 9x package version.
-|-
-| Textpad v3.2.11
-| ✔
-| ✔
-| Tested on Wii.
-|-
-| TreePad v2.3.5a
-| ✔
-| ✔
-| v2.6.5F throws 'Access violation' notices. Tested on Wii.
-|-
-| Vim v6.4
-| ✔
-| ✔
-| Tested on Wii.
-|-
-| WinVi v2.97
-| ✔
-| ✔
-| v2.98+ drop support for NT4 & require Windows 2000. Tested on Wii.
+| eXeScope v6.00 || ◎ || ○ || Executable file resource editor.
 |}
-=Graphics=
-'''Image Editors'''
+
+== 1.5 ROM & Save Manipulation ==
 {| class="wikitable" border="1"
-!  Title/Version
-!  Runs?
-!  Functional?
-!  Additional information
+! Title/Version !! Runs? !! Functional? !! Additional Information
 |-
-| Paint Shop Pro v4.15
-| ✔
-| ✔
-| Tested on Wii.
+| Flips v1.31 || ◎ || ○ || Floating IPS (BPS/IPS) patcher for ROMs.
 |-
-| Ulead PhotoImpact 3.02 SE
-| ✔
-| ✔
-| Tested on Wii.
+| GCMUtility v0.6 || ◎ || ○ || GameCube ISO/GCM compression and management tool.
 |-
-| Ulead PhotoImpact 4.2
-| ✔
-| ✔
-| Setup won’t run; install on another PC or under Wine and copy the files over. Last working version as PhotoImpact 5 won't launch due to missing ordinals.
+| GameShark Pro Utilities (N64 v3) || ◎ || ○ || PC-to-N64 GameShark communication tools.
+|-
+| IP.BIN 4 Win v0.8b || ◎ || ○ || Dreamcast boot sector (IP.BIN) editor.
+|-
+| Lunar IPS v1.03 || ◎ || ○ || Standard utility for applying IPS patches to ROMs.
+|-
+| PPF-O-Matic v3.0 || ◎ || ○ || Standard utility for applying PPF (PlayStation) patches.
+|-
+| PSXGameEdit v1.60 || ◎ || ○ || PlayStation 1 memory card save editor.
+|-
+| SMILE (Super Metroid Integrated Level Editor) || × || × || Advanced level editor for Super Metroid. '''Note:''' Incompatible; requires NT4 Service Pack 3 or higher.
 |}
-'''Image Viewers'''
+
+== 1.6 Tile & Texture Design ==
 {| class="wikitable" border="1"
-!  Title/Version
-!  Runs?
-!  Functional?
-!  Additional information
+! Title/Version !! Runs? !! Functional? !! Additional Information
 |-
-| IrfanView v3.97
-| ✔
-| ✔
-| Tested on Wii.
+| Mappy v1.4.23 || ◎ || ○ || General purpose 2D tile-based map editor.
+|-
+| NES Screen Tool v2.51 || ◎ || ○ || Graphics and nametable editor for NES.
+|-
+| Tile Layer Pro v1.1 || ◎ || ○ || Essential tile/sprite editor for various retro consoles.
+|-
+| Wally v1.55B || ◎ || ○ || Texture editing tool for Quake/Half-Life era engines.
 |}
-'''Modelling'''
+
+= 2. Emulation & Gaming =
+
+== 2.1 Nintendo Emulation ==
 {| class="wikitable" border="1"
-!  Title/Version
-!  Runs?
-!  Functional?
-!  Additional information
+! Title/Version !! Runs? !! Functional? !! Additional Information
 |-
-| Blender v2.28
-| ✔
-| ✔
-| Tested on Wii.
+| Boycott Advance v0.2.8 || ◎ || ○ || Early GameBoy Advance emulator.
 |-
-| Bryce 2
-| ✔
-| ✔
-| Setup won’t run; install on another PC or under Wine and copy the files over. The CD must be mounted to complete registration. Rendering is slow on weaker hardware.
+| Famtasia v6.0 || ◎ || ○ || Early NES/Famicom emulator.
 |-
-| Bryce 3D (Demo)
-| ✔
-| ✔
-| Same as Bryce 2; identical setup requirements and limitations. Last working version as Bryce 4 and beyond require Service Pack 3.
+| NO$GBA v3.06 || ◎ || ○ || The Martin Korth GBA/NDS emulator.
 |-
-| MilkShape 3D v1.1.1
-| ✔
-| ✔
-| Tested on Wii.
+| NO$GMB v2.5 || ◎ || ○ || The Martin Korth original Game Boy emulator.
+|-
+| NO$NES v1.2 || ◎ || ○ || The Martin Korth NES emulator.
+|-
+| NO$SNS v1.6 || ◎ || ○ || The Martin Korth SNES emulator.
+|-
+| Snes9x v1.43 || ◎ || ○ || Classic SNES emulator.
+|-
+| VisualBoyAdvance v1.7.2 || ◎ || ○ || GameBoy/GBA emulator.
 |}
-'''Multimedia Authoring'''
+
+== 2.2 Sony & Sega Emulation ==
 {| class="wikitable" border="1"
-!  Title/Version
-!  Runs?
-!  Functional?
-!  Additional information
+! Title/Version !! Runs? !! Functional? !! Additional Information
 |-
-| GIF Construction Set (1995)
-| ✔
-| ✔
-| Will get prompted to register since it's shareware.
+| AdriPSX ILE Edition v1.0.5 || ◎ || ○ || HLE-based PlayStation 1 emulator.
+|-
+| NO$PSX v2.2 || ◎ || ○ || The Martin Korth PS1 emulator.
+|-
+| PSEmu Pro v1.0.20 || ◎ || ○ || Plugin-based PS1 emulator.
+|-
+| SMS Plus v0.9.3.1 || ◎ || ○ || Sega Master System and Game Gear emulator.
 |}
-=Home & Lifestyle=
-'''Cooking & Recipe Managers'''
+
+== 2.3 Retro & Multi-System Emulation ==
 {| class="wikitable" border="1"
-!  Title/Version
-!  Runs?
-!  Functional?
-!  Additional information
+! Title/Version !! Runs? !! Functional? !! Additional Information
 |-
-| Now You're Cooking! v5.19
-| ✔
-| ✔
-| Tested on Wii.
+| NO$2K6 v1.1 || ◎ || ○ || The Martin Korth Atarti 2600 emulator.
+|-
+| NO$C64 v1.1 || ◎ || ○ || The Martin Korth Commodore 64 emulator.
+|-
+| NO$CPC v1.8 || ◎ || ○ || The Martin Korth Amstrad CPC emulator.
+|-
+| NO$MSX v1.5 || ◎ || ○ || The Martin Korth MSX system emulator.
+|-
+| NO$X51 v1.5 || ◎ || ○ || The Martin Korth 8051 Microcontroller emulator.
+|-
+| NO$ZX v2.0 || ◎ || ○ || The Martin Korth ZX Spectrum emulator.
+|-
+| Neopocott v0.38b || ◎ || ○ || Neo Geo Pocket Color emulator.
+|-
+| Yame v0.38 || ◎ || ○ || Multi-system emulator (GB/NES/PC Engine).
 |}
-'''Desktop Toys & Virtual Pets'''
+
+== 2.4 Action & Adventure Games ==
 {| class="wikitable" border="1"
-!  Title/Version
-!  Runs?
-!  Functional?
-!  Additional information
+! Title/Version !! Runs? !! Functional? !! Additional Information
 |-
-| Felix I
-| ✔
-| ✔
-| Tested on Wii.
+| Kusoshuu v1.00c || ◎ || ○ || 2P Local VS Dogfighter; All-Range Mode movement with SNES-style flat-shaded 3D.
+|-
+| Realmz || ◎ || ○ || Classic 90s fantasy RPG. Originally a Mac stape.
 |}
-=Internet=
-'''Browsers'''
+
+== 2.5 Board, Card & Puzzle Games ==
 {| class="wikitable" border="1"
-!  Title/Version
-!  Runs?
-!  Functional?
-!  Additional information
+! Title/Version !! Runs? !! Functional? !! Additional Information
 |-
+| Crossword Compiler v5.1 || ◎ || ○ || Professional crossword creation software.
 |-
-| Netscape Communicator v4.80
-| ✔
-| ✔
-| Setup refuses to run. Install on another PC or under Wine, then copy the installed files over manually.
+| Hoyle Card Games || ◎ || ○ || Classic card game suite (Poker, Solitaire, etc.).
 |-
-| Opera v7.54u2
-| ✔
-| ✔
-| Installs and runs fine; the last usable browser for this environment.
+| Kiko v1.5 (Phillippe Galmel) || ◎ || ○ || "Collapse" style puzzle. Strategic color clearing to prevent isolated blocks.
 |-
-| Opera 8.54
-| ✔
-| ~
-| Installs and runs despite showing a USER.EXE ‘invalid NT image’ error during setup, which can be safely dismissed.
+| Mastermind v1.7 (Phillippe Galmel) (French) || ◎ || ○ || Code-breaking logic game.
 |-
-| Opera 9.64
-| ✔
-| ✖
-| Installs and runs despite the USER.EXE error; warns about Msimg32.dll and uses significantly more memory. Not recommended for weak hardware.
+| Memory v1.0 (Phillippe Galmel) || ◎ || ○ || Classic card-matching memory trainer.
+|-
+| NagaSkaki v5.12 || ◎ || ○ || Fully-featured chess engine and interface.
+|-
+| Ping v1.2 (Phillippe Galmel) || ◎ || ○ || Logic/Parity puzzle (similar to Lights Out). Pieces flip adjacent tiles; 5x5 mode omitted as unsolvable.
+|-
+| Simon v1.0 || ◎ || ○ || Digital clone of the Simon electronic toy on Macromedia Flash 5.
+|-
+| Sokoban v3.4.0.0 (Phillippe Galmel) || ◎ || ○ || The classic crate-pushing puzzle game.
+|-
+| Super Mastermind v1.7 (Phillippe Galmel) || ◎ || ○ || Advanced version of the Mastermind logic game.
+|-
+| Taguin v1.1 (Phillippe Galmel) (French) || ◎ || ○ || Slide-puzzle variant.
+|-
+| TrenteSix v1.2 (Phillippe Galmel) || ◎ || ○ || "Knight's Tour" logic puzzle. Aim is to cover the board using only Chess Knight move patterns.
+|-
+| UNO v1.6 (Neale Davidson) || ◎ || ○ || Digital version of the popular card game.
 |}
-'''IRC'''
+
+== 2.6 Gaming Aids & Utilities ==
 {| class="wikitable" border="1"
-!  Title/Version
-!  Runs?
-!  Functional?
-!  Additional information
+! Title/Version !! Runs? !! Functional? !! Additional Information
 |-
-| mIRC v6.35
-| ✔
-| ?
-| Useless without network drivers.
+| Grog's Dice v1.25 || ◎ || ○ || Portable RPG utility. Supports 1d2 to 10d100 with +/- 10 modifiers and 10-roll history.
+|-
+| Maze Builder v1.0 || ◎ || ○ || Generates random labyrinths/mazes.
+|-
+| Nice Dice v2.0 || ○ || ○ || Visual dice rolling utility. '''Note:''' Requires forced x86 installation.
+|-
+| Random Dice Roller v1.0 || ◎ || ○ || MSC Software RPG utility. Simulates up to 100 dice with up to 100 sides each.
 |}
-=Multimedia=
-'''Audio Editors'''
+
+= 3. Graphics & Multimedia =
+
+== 3.1 Image Editing & Painting ==
 {| class="wikitable" border="1"
-!  Title/Version
-!  Runs?
-!  Functional?
-!  Additional information
+! Title/Version !! Runs? !! Functional? !! Additional Information
 |-
-| Audacity v1.2.6
-| ✔
-| ?
-| Needs a sound card driver for further testing.
+| Adobe Photoshop 5.0 || ○ || ○ || The industry-standard raster editor. '''Note:''' Requires forced x86 install. 5.5 requires Manual Transfer (Workaround).
 |-
-| GoldWave v4.12
-| ✔
-| ?
-| Needs a sound card driver for further testing.
+| Art Dabbler v2.1 || ◎ || ○ || A digital "sketchbook" aimed at beginners.
+|-
+| D-Pixed v2.17 [International Edit. || ◎ || ○ || Legendary Japanese pixel art software.
+|-
+| GraphicsGale [English] || ◎ / ○ || ○ || Industry standard for pixel art and animation. '''Note:''' v1.60 installs natively; v1.93.24 requires a Manual Transfer (Workaround).
+|-
+| IDraw v3.32.03 [Tr. English by RPG Advocate & Flat2D] || ◎ || ○ || Sprite/Tile editor.
+|-
+| Icon, Cursor and Animated Cursor Editor v0.3 || ◎ || ○ || Specialized tool for .ICO and .CUR files.
+|-
+| JASC Paint Shop Pro 4.15 SE || ◎ || ○ || The legendary lightweight alternative to Adobe Photoshop.
+|-
+| Kai's Photo Soap || ○ || × || An early attempt at automated photo "cleaning" and retouching. '''Note:''' Even with forced x86 installation, it fails with an "Application failed to initialize properly" error.
+|-
+| Kai's Photo Soap 2 || ○ || △ || Updated version with more robust tools. '''Note:''' Requires QuickTime 3 for full functionality.
+|-
+| Kai's SuperGOO || ○ || ○ || A "liquid" image distortion tool that allows for real-time smearing and caricature creation. '''Note:''' Requires forced x86 installation.
+|-
+| Kai's PowerGOO || ○ || △ || The predecessor to SuperGOO. '''Note:''' Requires forced x86 installation; menu graphics are corrupted, making navigation difficult.
+|-
+| OpenCanvas v1.1b72 [Tr. English by Flat2D || ◎ || ○ || Early version of the painting tool with session recording.
+|-
+| Photoline v2.23 || ◎ || ○ || Lightweight but powerful raster/vector editor.
+|-
+| Pixia v4.3d [English] || ○ || ○ || Full-featured digital painting and retouching tool. '''Note:''' Requires a Manual Transfer (Workaround).
+|-
+| Quick Paint v1.50 || ◎ || ○ || Simple, fast-loading sketching tool.
+|-
+| Ulead PhotoImpact || ◎ / ○ || ○ || Lightweight but surprisingly deep image editor. '''Note:''' v3.02 SE installs natively and v4.2 requires a forced x86 installation. (Photoimpact 5+ is incompatible).
 |}
-'''Players'''
+
+== 3.2 3D Modeling & Rendering ==
 {| class="wikitable" border="1"
-!  Title/Version
-!  Runs?
-!  Functional?
-!  Additional information
+! Title/Version !! Runs? !! Functional? !! Additional Information
 |-
-| QuickTime 2.1.2 59
-| ✔
-| ✔
-| Tested on Wii.
+| Blender v2.28 || ◎ || ○ || Early version of the open-source 3D suite.
 |-
-| VLC 0.5.1
-| ✔
-| ✔
-| Tested on Wii.
+| Bryce 2 || ○ || ○ || Famous for generating photorealistic 3D landscapes and fractal terrains. '''Note:''' Requires forced x86 installation.
 |-
-| WinAmp v2.5
-| ✔
-| ?
-| Needs a sound card driver for further testing.
+| Bryce 3D (Full & Demo) || ○ || ○ || Introduced animation and expanded atmospheric effects to the Bryce engine. '''Note:''' Requires forced x86 installation.
+|-
+| FF VII 3D model viewer [Tr. English] || ◎ || ○ || Specialized viewer for Final Fantasy VII (PS1) assets.
+|-
+| Hexagreat 3D v5.25 [Tr. English by Flat2D] || ◎ || ○ || Japanese 3D modeling software.
+|-
+| LogoMotion v2.1 || ○ || △ || 3D title and logo animation utility. '''Note:''' Even with forced x86 installation, it will crash when reloading the "Props" library.
+|-
+| Milkshape 3D v1.1.1 || ◎ || ○ || Low-poly modeler used for game modding (HL/Quake).
+|-
+| Pygmalion 3D || ◎ || ○ || Early 3D modeling tool. '''Note:''' Must switch display to 256 colors during Intel driver/program installation; can revert to high color after first launch.
+|-
+| Terragen v0.7.22 || ○ || ○ || Photorealistic landscape renderer. '''Note:''' Requires forced x86 installation.
 |}
-=Office=
-'''Document Viewers'''
+
+== 3.3 Vector, Typography & Design ==
 {| class="wikitable" border="1"
-!  Title/Version
-!  Runs?
-!  Functional?
-!  Additional information
+! Title/Version !! Runs? !! Functional? !! Additional Information
 |-
-| Adobe Acrobat Reader v5.1.0
-| ✔
-| ✔
-| Loads PDFs.
+| Adobe Dimensions 3.0|| ○ || ○ || Specialized tool for turning 2D vector artwork into 3D shapes with lighting and textures. '''Note:''' Requires forced x86 installation.
 |-
-| Foxit PDF Reader v1.3 (0104)
-| ✔
-| ✔
-| Loads PDFs on limited hardware better than Adobe Acrobat Reader.
+| Adobe Illustrator 7.0 || ○ || ○ || Professional vector graphics editor. '''Note:''' Requires forced x86 installation.
+|-
+| Adobe Streamline 4.0 || ○ || ○ || Autotracing software used to convert scanned bitmapped images into editable vector line art. '''Note:''' Requires forced x86 installation.
+|-
+| CompactDraw 1.0 || ◎ || ○ || Lightweight vector drawing application.
+|-
+| The Font Thing v0.8 || ○ || ○ || Excellent font management and preview utility. '''Note:''' Requires forced x86 installation.
 |}
-'''Office Suites'''
+
+== 3.4 Animation & Effects ==
 {| class="wikitable" border="1"
-!  Title/Version
-!  Runs?
-!  Functional?
-!  Additional information
+! Title/Version !! Runs? !! Functional? !! Additional Information
 |-
-| StarOffice 5.0
-| ✔
-| ✔
-| Works as long as you don't install Java components.
+| CreaToon v1.2 || ○ || ○ || 2D cut-out animation software. '''Note:''' Requires a Manual Transfer (Workaround).
+|-
+| Dance Studio || ○ || × || 3D character animation software for beginners. '''Note:''' Even with forced x86 installation, Setup blocks at the end with a "Not compatible with Windows NT" error; requires DirectX 6.
+|-
+| GIF Construction Set 95 || ◎ || ○ || Standard utility for creating animated GIFs.
+|-
+| Kai's Power SHOW || ○ || ○ || A quirky presentation and slideshow tool featuring high-end transitions and "organic" UI. '''Note:''' Requires forced x86 installation.
+|-
+| WinCIG v1.20 || ◎ || ○ || Chaos Image Generator for abstract graphics.
+|-
+| WinMorph v2.1 || ◎ || ○ || High-performance warping and morphing software.
 |}
-=Programming=
-'''Hex Editors'''
+
+== 3.5 Viewing, Capture & Measurement ==
 {| class="wikitable" border="1"
-!  Title/Version
-!  Runs?
-!  Functional?
-!  Additional information
+! Title/Version !! Runs? !! Functional? !! Additional Information
 |-
-| XVI32 v2.55
-| ✔
-| ✔
-| Tested on Wii.
+| ACDSee 32 v2.22 || ◎ || ○ || The fastest image viewer of the NT4 era.
+|-
+| Color Detector v2.0 || ◎ || ○ || Screen-sampling hex/RGB color picker.
+|-
+| Driveuse v1.00 || ◎ || ○ || Visual disk space usage analyzer.
+|-
+| Hypercam v1.72.00 || ◎ || ○ || Screen recording software for making tutorials. Has the "Unregistered Hypercam" watermark.
+|-
+| ImageFox v2 || ◎ || ○ || Enhances "Open/Save" dialogs with image previews. '''Note:''' The installer will complain that you don't have IE 3.02 to view its help files, but it can be safely dismissed.
+|-
+| ImageSieve v1.1 || ◎ || ○ || Image organization and filtering tool.
+|-
+| IrFanView v3.97 || ◎ || ○ || Essential lightweight multi-format image viewer.
+|-
+| Screen Ruler v1.1 || ◎ || ○ || On-screen pixel ruler for UI design.
+|-
+| ScreenGrab v1.1 || ◎ || ○ || Simple screenshot utility.
+|-
+| ScreenTaker v4.10 || ◎ || ○ || Automated screen capture tool.
+|-
+| Susie v0.47b || ◎ || ○ || Popular Japanese image viewer/plugin system.
+|-
+| XnView v1.50 || ◎ || ○ || Robust image viewer and batch converter.
 |}
-=System Utilities=
-'''Desktop Tweaks'''
+
+== 3.6 Audio & Video Production ==
 {| class="wikitable" border="1"
-!  Title/Version
-!  Runs?
-!  Functional?
-!  Additional information
+! Title/Version !! Runs? !! Functional? !! Additional Information
 |-
-| Transparent DeskTop (Oct. 1998 release)
-| ✔
-| ✔
-| Removes the colored block behind the file names of your desktop.
+| Audacity v1.2.6 || ◎ || ○ || Open-source multi-track audio editor.
+|-
+| Cool Edit 95 || ◎ || ○ || The legendary digital audio workstation (Pre-Adobe).
+|-
+| DivFix v1.13 || ◎ || ○ || Repairs broken or incomplete AVI files.
+|-
+| GoldWave v4.12 || ◎ || ○ || Highly efficient digital audio editor.
+|-
+| MP4Cam2AVI v2.83 || ◎ || ○ || Repacks MPEG4 (MOV/MP4) to AVI without re-encoding.
+|-
+| TFM Music Maker v1.4 || ◎ || ○ || FM-synthesis tracker for Yamaha YM2612.
+|-
+| MIDI Velocity Changer || ◎ || ○ || Utility for batch editing MIDI velocity curves.
+|-
+| Videotrope v1.00e || ◎ || ○ || Simple, lightweight video player/editor.
+|-
+| VirtualDub v1.10.0 || ◎ || ○ || Essential AVI capture and processing tool.
 |}
-'''Disc Image Tools'''
+
+== 3.7 Media Playback ==
 {| class="wikitable" border="1"
-!  Title/Version
-!  Runs?
-!  Functional?
-!  Additional information
+! Title/Version !! Runs? !! Functional? !! Additional Information
 |-
-| CDMage v1.02.1
-| ✔
-| ✔
-| Tested on Wii.
+| CoolPlayer Build 8472 || ◎ || ○ || Extremely lightweight, skinable audio player.
+|-
+| MPlayerGUI 0.6.79 || ◎ || ○ || Frontend for the versatile MPlayer engine.
+|-
+| Serenity Audio Player v3.4.1 || ◎ || ○ || Lightweight player that uses native Windows codecs.
+|-
+| VLC v0.5.1 || ◎ || △ || Early version of the "play everything" media player.
+|-
+| WinAmp v2.5 || ◎ || ○ || The definitive MP3 player of the era.
 |}
-'''File Verification'''
+
+= 4. Text & Office =
+
+== 4.1 General & Technical Editors ==
 {| class="wikitable" border="1"
-!  Title/Version
-!  Runs?
-!  Functional?
-!  Additional information
+! Title/Version !! Runs? !! Functional? !! Additional Information
 |-
-| dsCRC v1.01
-| ✔
-| ✔
-| CRC verification for a file that can either be run from the command line or via drag-and-drop.
+| Akelpad v2.2.1a || ◎ || ○ || Open-source replacement for Windows Notepad.
 |-
-| dsMD5 v1.02
-| ✔
-| ✔
-| MD5 verification for a file that can either be run from the command line or via drag-and-drop.
+| Gvim v6.4 || ◎ || ○ || Graphical version of the Vim text editor.
 |-
-| dsSHA v1.02
-| ✔
-| ✔
-| SHA-1 verification for a file that can either be run from the command line or via drag-and-drop.
+| JFC v1.20 || ◎ || ○ || Japanese flashcard program by Glenn Rosenthal (JWPce).
 |-
-| WinMD5 v1.20
-| ✔
-| ~
-| The “Browse” button causes it to hang. Dragging a file into the window works normally and will generate the MD5 hash without issues.
+| JWPce v1.34 || ◎ || ○ || Japanese word processor for non-Japanese OS.
+|-
+| MemPad v2.43 || ◎ || ○ || Tree-structured note-taking tool.
+|-
+| Metapad v3.51 LE || ◎ || ○ || Fast, feature-rich Notepad replacement.
+|-
+| Programmer's File Editor v1.01 || ◎ || ○ || Large-file text editor for developers.
+|-
+| Prolix Text Editor v2.1 || ◎ || ○ || Simple, clean text editor.
+|-
+| TED Notepad v5.4.2 LE || ◎ || ○ || Notepad replacement with advanced text processing.
+|-
+| TextPad v3.2.11 || ◎ || ○ || Robust general-purpose text editor.
+|-
+| UltraEdit v6.10 || ◎ || ○ || Industry standard hex and text editor.
+|-
+| Vim v6.4 || ◎ || ○ || The classic modal text editor.
+|-
+| WinVi v2.97 || ◎ || ○ || Vi-like editor for Windows. '''Note:''' Newer versions don't support Windows NT4.
 |}
-'''Shell Replacements'''
+
+== 4.2 Creative & Project Writing ==
 {| class="wikitable" border="1"
-!  Title/Version
-!  Runs?
-!  Functional?
-!  Additional information
+! Title/Version !! Runs? !! Functional? !! Additional Information
 |-
-| LiteStep b24.5
-| ✔
-| ✖
-| Installs successfully, but LiteStep displays repeated “This image could not be loaded…” error dialogs on startup. Once dismissed, they do not reappear, but the issue occurs every launch and significantly impacts usability.
+| DreamUp v2.0 || ○ || ○ || Creative writing and world-building tool. '''Note:''' Requires forced x86 installation.
+|-
+| Everchanging Book of Names || ◎ || ○ || Complex random name generator for writers/RPGs.
+|-
+| KeyNote v1.6.5 || ◎ || △ || Tabbed, tree-based notebook and organizer. '''Note:''' Runs successfully, but UI is degraded with missing toolbar icons.
+|-
+| NoteTab Pro v7.2 || ◎ || ○ || Powerful text editor and HTML coding tool.
+|-
+| RoughDraft v2.11 || ◎ || ○ || Word processor designed for creative writers.
+|-
+| TreeDBNotes v1.0 || △ || ○ || Universal information manager and notepad. '''Note:''' Triggers a "Bad Image USER.EXE" error during setup; however, the installation completes and the program remains fully functional.
+|-
+| TreePad v2.3.5a || ◎ || ○ || Compact Personal Information Manager (PIM).
+|}
+
+== 4.3 Hex, Binary & Encoding ==
+{| class="wikitable" border="1"
+! Title/Version !! Runs? !! Functional? !! Additional Information
+|-
+| Encoding Repair Kit v1.2 || ◎ || ○ || Fixes "mojibake" and character encoding errors.
+|-
+| Funduc Search and Replace || ◎ || ○ || Multi-file string replacement utility.
+|-
+| HEdit Pro v2.1 || ◎ || ○ || Professional hex editor.
+|-
+| SHexView v2.01 || ◎ || ○ || Simple hex viewer.
+|-
+| TexRep v1.1 || ◎ || ○ || Batch text replacement tool.
+|-
+| XVI32 v2.55 || ◎ || ○ || Famous, lightweight freeware hex editor.
+|}
+
+== 4.4 Document Viewers & Editors ==
+{| class="wikitable" border="1"
+! Title/Version !! Runs? !! Functional? !! Additional Information
+|-
+| AbiWord v0.9.2 || ◎ || ○ || Lightweight open-source word processor.
+|-
+| Adobe Acrobat Reader 5.1 || ○ || ○ || Industry standard for viewing, navigating, and printing PDF v1.4 documents. '''Note:''' Requires manual extraction of the READER folder inside the exe to bypass the installer.
+|-
+| Foxit Reader v1.3 (0104) || ◎ || ○ || Ultra-fast, lightweight PDF viewer.
+|-
+| Word97 Converter || ◎ || ○ || Compatibility pack for Word documents.
+|}
+
+== 4.5 Office Suites & Planning ==
+{| class="wikitable" border="1"
+! Title/Version !! Runs? !! Functional? !! Additional Information
+|-
+| Calc98 v5.30 || ◎ || ○ || Advanced engineering and scientific calculator.
+|-
+| Calendar Magic v13.8 || ◎ || ○ || Massively comprehensive calendar and unit converter.
+|-
+| ESB Calculator v7.3.1 || ◎ || ○ || Scientific calculator with memory and paper trail.
+|-
+| ESBUnitCov v4.5 || ◎ || ○ || Professional unit conversion utility.
+|-
+| Matrix Calc v1.0 || ◎ || ○ || Specialized tool for linear algebra and matrices.
+|-
+| Mind Manager v3.5 || ◎ || ○ || Early mind-mapping and brainstorming software.
+|-
+| StarOffice 5.0 || ◎ || ○ || The ancestor of OpenOffice/LibreOffice. '''Note:''' Don't install Java during setup if prompted.
+|}
+
+== 4.6 Security & Password Managers ==
+{| class="wikitable" border="1"
+! Title/Version !! Runs? !! Functional? !! Additional Information
+|-
+| CryptNote v1.01 || ◎ || ○ || Secure text editor that transparently encrypts/decrypts text using the AES/Rijndael algorithm.
+|-
+| DIZzy v1.12 || ◎ || ○ || Specialized viewer for .DIZ and .NFO files.
+|-
+| HTMLAsText v1.11 || ◎ || ○ || Converts HTML pages to clean plain text.
+|-
+| PassKeeper v1.2 || ◎ || ○ || Simple password storage database.
+|-
+| Passpack || ◎ || ○ || Secure credentials manager.
+|}
+
+= 5. System, File & Interface =
+
+== 5.1 File & Archive Management ==
+{| class="wikitable" border="1"
+! Title/Version !! Runs? !! Functional? !! Additional Information
+|-
+| 2xExplorer v1.4.1.12 || ◎ || ○ || Dual-pane file manager (Norton Commander style).
+|-
+| 7-Zip v9.20 || ◎ || △ || High-performance Lempel–Ziv–Markov chain algorithm (LZMA) archiver. Provides essential support for 7z, ZIP, GZIP, BZIP2, and many other formats. '''Note:''' Toolbar icons are missing, but you can hide them.
+|-
+| CDMage v1.02.1 || ◎ || ○ || CD-ROM image corruption repair and editor.
+|-
+| CDex v1.51 || ◎ || △ || High-quality CD-to-MP3 ripper. '''Note:''' Throws "wnaspi32.dll" and "Native NT SCSI Library" errors during launch; continues to load despite these driver warnings, but SCSI/ASPI functionality is impaired.
+|-
+| DiskTools ImageMaker v1.1 || ◎ || ○ || Floppy and disk imaging utility.
+|-
+| Freezip v1.4.9 || ◎ || ○ || Extremely simple shell-integrated ZIP tool.
+|-
+| HFVExplorer v1.3.1 || ◎ || ○ || Accesses classic Mac HFS volumes on PC.
+|-
+| HJSplit v3.0 || ◎ || ○ || Utility for splitting and joining large files.
+|-
+| Icon Viewer v3.5 || ◎ || ○ || Shell extension to view icons within files.
+|-
+| IsoBuster v2.4.0.1 || ◎ || ○ || Ultimate CD/DVD data recovery tool.
+|-
+| LHASA v0.20 || ◎ || ○ || Decompressor for LZH/LHA archives.
+|-
+| Lupas Rename v5.0 || ◎ || ○ || Powerful batch file renaming utility.
+|-
+| Name Swapper || ◎ || ○ || Specific file renaming tool.
+|-
+| PowerArchive 2003 8.70.10 || ◎ || △ || Fast, feature-rich compression manager. '''Note:''' Will crash if you try to extract a compressed file from a mounted ISO file.
+|-
+| PowerCopy v2.10 || ◎ || ○ || Robust file copying tool for failing media.
+|-
+| Retro7-Zip v24.09+5 || ◎ || ○ || Modern backport of 7-Zip in commmand-line form.
+|-
+| Servant Salamander v1.52 || ◎ || ○ || Classic dual-pane file manager.
+|-
+| SetFileDate v1.0 || ◎ || ○ || Batch utility to modify file timestamps.
+|-
+| Total Commander v6.56 || ◎ || ○ || The king of dual-pane file management.
+|-
+| TransMac v5.4 || ◎ || ○ || Read/Write Macintosh high-density disks. (Newer versions are incompatible.)
+|-
+| WinImage v8.10.8100 || ◎ || ○ || Standard utility for disk image management.
+|-
+| WinRAR v2.80 || ◎ || ○ || Early version of the RAR archive manager.
+|-
+| WinZip v9.0 || ◎ || ○ || The classic ZIP utility.
+|-
+| dirCase || ◎ || ○ || Tool for fixing file-case naming issues.
+|-
+| dsFSR v1.00 || ◎ || ○ || File search and replace utility.
+|}
+
+== 5.2 Disk, Backup & Recovery ==
+{| class="wikitable" border="1"
+! Title/Version !! Runs? !! Functional? !! Additional Information
+|-
+| ERUNT - The Emergency Recovery Utility NT || ◎ || ○ || Emergency Recovery Utility for the NT Registry.
+|}
+
+== 5.3 Security & Verification ==
+{| class="wikitable" border="1"
+! Title/Version !! Runs? !! Functional? !! Additional Information
+|-
+| CDCRC v1.02 || ◎ || ○ || Files verification software that creates and verifies a list of file signatures for CD-R/RW compilations.
+|-
+| DSE v1.00 || ◎ || ○ || A dedicated file encryption program.
+|-
+| DVDsig v1.01 || ◎ || ○ || MD5 checksum tool for optical discs.
+|-
+| Jphswin BETA test rev 0.5 || ◎ || ○ || Steganography tool for hiding data in JPEGs.
+|-
+| Stash || ◎ || ○ || Secure file hiding/encryption utility.
+|-
+| SureCrypt v1.00 || ◎ || ○ || Ultra-small encryption utility optimized for fast processing of extremely large files at disk-copy speeds.
+|-
+| Toast442 MD5 GUI || ◎ || ○ || Simple drag-and-drop MD5 hash generator.
+|-
+| Trombettworks File Compare v1.2 || ◎ || ○ || Byte-by-byte file comparison tool.
+|-
+| WildCrypt v1.00 || ◎ || ○ || AES/Rijndael encryption software that excludes key/data verification.
+|-
+| WinMD5Free v1.20 || ◎ || △ || Verification tool that shows the MD5 hash. '''Note:''' ''Browse'' button hangs; must drag files in.
+|-
+| dsCRC v1.01 || ◎ || ○ || Generates a CRC of a file compatible with PKZip and WIN-SFV32.
+|-
+| dsCrypt v1.10 || ◎ || ○ || AES/Rijndael file encryption software featuring BruteHalt resistance and a Secure PassPad® to bypass keyloggers.
+|-
+| dsMD5 v1.02 || ◎ || ○ || Produces an MD5 digital file signature for detecting file tampering or verifying downloads.
+|-
+| dsSFV v1.20 || ◎ || ○ || Integrity verification tool that creates and verifies file CRCs in the popular Simple File Verification (.sfv) format.
+|-
+| dsSHA v1.02 || ◎ || ○ || Produces a SHA-1 digital file signature.
+|-
+| proFILEr v1.01 || ◎ || ○ || Statistical analysis tool that calculates file entropy, mean, median, deviation, and chi-square values.
+|}
+
+== 5.4 System Maintenance & Benchmarks ==
+{| class="wikitable" border="1"
+! Title/Version !! Runs? !! Functional? !! Additional Information
+|-
+| Agent Ransack v1.0.2 || ○ || ○ || High-speed "Grepping" file search tool. '''Note:''' Requires forced x86 installation.
+|-
+| AutoNTLogon || ◎ || ○ || Configures automatic login for NT4. No more having to press CTRL + ALT +DEL & typing your password in at login.
+|-
+| CrystalMarkRetro NT v2.1.0 || ◎ || ○ || Modern benchmark tool.
+|-
+| FreeMate v2.7.7 || ◎ || ○ || System optimization and cleanup suite.
+|-
+| MS RegClean v4.1a || ◎ || ○ || Microsoft's official registry cleaner.
+|-
+| MyUninstaller v1.75 || ◎ || ○ || Alternative to the standard ''Add/Remove Program'' menu.
+|-
+| Rebooter v2.31 || ◎ || ○ || Automated reboot/shutdown scheduler.
+|}
+
+== 5.5 Interface & Shell Tweaks ==
+{| class="wikitable" border="1"
+! Title/Version !! Runs? !! Functional? !! Additional Information
+|-
+| 4DOS for NT v2.52A || ◎ || ○ || Powerful command-line shell replacement.
+|-
+| AppBar v1.02 || ◎ || ○ || Creates custom docks and toolbars.
+|-
+| Autorun v1.00 || ◎ || ○ || Configures CD-ROM autorun behavior.
+|-
+| CLCL v1.1.2 [English] || ◎ || ○ || Clipboard caching and management tool.
+|-
+| ClipTray v1.4 || ◎ || ○ || System tray-based clipboard history.
+|-
+| DeskSweeper v2.0 || ◎ || ○ || Hides/cleans desktop icons.
+|-
+| LiteStep b24.5 || ◎ || △ || Afterstep-style shell replacement. '''Note:''' Displays repeated “This image could not be loaded…” error dialogs on startup. Once dismissed, they do not reappear, but the issue occurs every launch and significantly impacts usability.
+|-
+| PureText v2.0 (Steve Miller) || ◎ || ○ || Pastes text without formatting (global hotkey).
+|-
+| Super Magnify v1.0 || ◎ || ○ || Screen magnification for accessibility.
+|-
+| TakeCommand32 v1.0 || ◎ || ○ || GUI-based command line tool for NT4.
+|-
+| Tame v3.34 || ◎ || ○ || CPU-cycle optimizer for DOS apps under NT4.
+|-
+| Transparent DeskTop (Oct. 1998) || ◎ || ○ || Early tweak to make icon labels transparent.
+|-
+| Wallpaper Randomizer v0.40 || ◎ || ○ || Cycles desktop background on a schedule.
+|-
+| clySmic Toys v3.00 || ◎ || ○ || A suite of lightweight desktop enhancements.
+|}
+
+== 5.6 System Runtimes & Add-ons ==
+{| class="wikitable" border="1"
+! Title/Version !! Runs? !! Functional? !! Additional Information
+|-
+| Macromedia Flash Player v7.0 r73 || ◎ || ○ || Essential for interactive archives and multimedia tools.
+|-
+| QuickTime v2.1.2 || ◎ || ○ || Required for many multimedia titles.
+|-
+| Visual Basic Runtimes (4, 5, & 6) || ◎ || ○ || Essential libraries for 32-bit x86 compatibility.
+|-
+| VMRUN v1.0d || ◎ || ○ || Multiple 16-bit WOW Virtual Machines for NT4.
+|}
+
+= 6. Library & Lifestyle =
+
+== 6.1 Language & Study Tools ==
+{| class="wikitable" border="1"
+! Title/Version !! Runs? !! Functional? !! Additional Information
+|-
+| Graphs (Graphical Expression Viewer) || ◎ || ○ || High-performance 3D function plotter by Jan Horn (Sulaco). Allows users to input mathematical expressions and visualize them as rotatable 3D graphs; includes pre-built templates for complex geometric patterns.
+|-
+| Japanese Flashcards v0.13 || ◎ || ○ || Flashcard tool for Kana and Kanji using a custom JIS/Unicode subsystem. '''Note:''' Requires specifically formatted 16-bit Unicode (.JPF) question files; supports multiple Romanized answers.
+|-
+| Jouyou Kanji || ◎ || ○ || Flash-based Kanji reference.
+|-
+| Kanji Bunka 32 v1.1 || ◎ || ○ || Kanji/Kana flashcard system by Christophe Verré. Supports JIS, EUC, and Shift-JIS file imports; utilizes KxxXxx.f00 font files (shared with JWP/JWPce) for variable font sizes up to 48x48.
+|-
+| Kanji Gold v2.10 || ◎ || ○ || Robust Kanji/Vocab learning tool by Dr. Denton Hewgill. Includes 6,000 Kanji and 44,000 compounds; features a "POPUP" mode for background study and integrates with JWPce for custom dictionaries.
+|-
+| Kanji School (Shareware Demo) || ◎ || ○ || Educational suite focused on 1,000 Grade School Kanji. Features animated stroke orders, an interactive drawing pad for writing practice, and tests divided by Japanese school grades/semesters.
+|-
+| KanjiBrowze PRO v2.1a || ◎ || ○ || Freeware dictionary search tool by MindDate. Seamlessly integrates EDICT and KANJIDIC files for advanced filtering. Supports printing search results as physical flashcards. '''Note:''' Requires a language-appropriate IME for Asian character input.
+|-
+| Learn Kana || ◎ || ○ || Hiragana and Katakana training.
+|-
+| MorseRabbit v0.21 || ◎ || ○ || Morse code trainer by Danny Ben Shitrit. Features two-way practice: "Normal" (audio/visual to text) and "Reverse" (text to spacebar tapping). Includes tiered lessons ranging from single characters to Prosigns and Q-Codes.
+|-
+| Stackz v2.0 || ◎ || ○ || Advanced shareware flashcard organizer by MindDate. Features a unique "Visual Stack" concept (color-coded by "freshness") and deep integration with Jim Breen's EDICT/KANJIDIC. Can extract vocabulary directly from web pages via the Japanese IME.
+|-
+| SuperMemo (7.5 & 8.4) || ◎ || ○ || Pioneer of Spaced Repetition (SRS). Note: 7.5 is freeware, 8.4 requires a registeration code.
+|-
+| The Box v2.0 || ◎ || ○ || Lightweight "flashcard" memorization tool by Nick Ramsay. Uses a leveling system based on passing percentages; requires manual creation of .txt vocab files using a specific "word+translation" format. '''Note:''' Answers must match file entries exactly (case/space sensitive).
+|-
+| TypingMaster v6.20 || ○ || ○ || Comprehensive typing course. '''Note''': Requires forced x86 installation. Will also throw a warning about the screen resolution being 640 x 480, but it can be safely dismissed.
+|-
+| Words Flash Japanese v1.09 || ◎ || ○ || Passive vocabulary trainer that displays words in a floating/transparent window. Features include mouse-over translations and customizable "flash" sequences. Supports user-created dictionary themes.
+|}
+
+=== 6.1.1 WikiTaxi Database Compatibility ===
+
+''Note: Pre-process xml.bz2 dumps into .taxi files on a real PC. Running the importer on the Gamecube, Wii, and Wii U is extremely slow and not recommended.''
+
+Files over 2 GB can be loaded via ISO, but risk I/O errors as they approach the 4 GB FAT32 limit. For stability, this list targets FAT16 compatibility (2 GB limit).
+
+{| class="wikitable" border="1"
+! Language !! Source File (.xml.bz2) !! Taxi File Size After Conversion
+|-
+| [CS] Czech || cswiki-20220501-pages-articles.xml.bz2 || 1.5 GB
+|-
+| [DE] German || dewiki-20061130-pages-articles.xml.bz2 || 1.2 GB
+|-
+| [EL] Greek || elwiki-20260401-pages-articles.xml.bz2 || 1.1 GB
+|-
+| [ES] Spanish || eswiki-20100408-pages-articles.xml.bz2 || 1.6 GB
+|-
+| [FI] Finnish || fiwiki-20260401-pages-articles.xml.bz2 || 1.5 GB
+|-
+| [FR] French || frwiki-20061204-pages-articles.xml.bz2 || 806.5 MB
+|-
+| [HU] Hungarian || huwiki-20220501-pages-articles.xml.bz2 || 1.6 GB
+|-
+| [ID] Indonesian || idwiki-20220420-pages-articles.xml.bz2 || 1.3 GB
+|-
+| [IT] Italian || itwiki-20100408-pages-articles.xml.bz2 || 1.9 GB
+|-
+| [JA] Japanese || jawiki-20070127-pages-articles.xml.bz2 || 792.0 MB
+|-
+| [KO] Korean || kowiki-20220420-pages-articles.xml.bz2 || 1.5 GB
+|-
+| [NL] Dutch || nlwiki-20110919-pages-articles.xml.bz2 || 1.3 GB
+|-
+| [NO] Norwegian || nowiki-20260401-pages-articles.xml.bz2 || 1.4 GB
+|-
+| [PL] Polish || plwiki-20111013-pages-articles.xml.bz2 || 1.6 GB
+|-
+| [PT] Portuguese || ptwiki-20111007-pages-articles.xml.bz2 || 1.5 GB
+|-
+| [RU] Russian || ruwiki-20100408-pages-articles.xml.bz2 || 1.8 GB
+|-
+| [EN] Simple English || simplewiki-20260401-pages-articles.xml.bz2 || 582.0 MB
+|-
+| [SV] Swedish || svwiki-20111016-pages-articles.xml.bz2 || 756.8 MB
+|-
+| [TR] Turkish || trwiki-20260401-pages-articles.xml.bz2 || 1.8 GB
+|-
+| [UK] Ukrainian || ukwiki-20160501-pages-articles.xml.bz2 || 1.9 GB
+|-
+| [ZH] Chinese || zhwiki-20140804-pages-articles.xml.bz2 || 1.9 GB
+|}
+
+== 6.2 Science & Reference ==
+{| class="wikitable" border="1"
+! Title/Version !! Runs? !! Functional? !! Additional Information
+|-
+| Astrolog v5.40 || ◎ || ○ || Renowned 100% freeware astrology suite by Walter D. Pullen.
+|-
+| Babylon v4.0.5 || ◎ || ○ || Single-click translation and dictionary tool.
+|-
+| LunaBar v5.20 || ◎ || ○ || Lunar phase tracker for the taskbar.
+|-
+| MoonTool v2.0 || ◎ || ○ || Astronomical moon information.
+|-
+| Ozi Explorer v3.73e || ◎ || ○ || GPS mapping and navigation software.
+|-
+| Quote for the Day v1.51 || ◎ || ○ || Random quote generator by Tom Hollander. Designed to replace the "Tip of the Day" at startup; features a 32-bit version with customizable fonts, colors, and an automated email signature updater. '''Note:''' Requires VB4 32-bit runtimes.
+|-
+| SkyMap v3.1.10 || ◎ || ○ || Virtual planetarium and star chart.
+|-
+| Solar System Info || ◎ || ○ || Interactive guide to the planets.
+|-
+| SwordSearcher v3.4 || ○ || ○ || High-performance Bible study suite by Brandon Staggs. '''Note:''' Requires forced x86 installation.
+|-
+| WikiTaxi v1.3.0 || ◎ || ○ || Offline Wikipedia reader and search engine. Uses highly compressed (*.taxi) databases created from MediaWiki XML dumps.
+|-
+| WordWeb 4.5a || ◎ || ○ || Integrated English dictionary and thesaurus.
+|-
+| World Book 1998 Multimedia Encyclopedia || ◎ || ○ || Massive reference library by IBM. While WikiTaxi is the "modern" library, this provides a classic 90s interactive multimedia experience. (1999+ is incompatible.)
+|-
+| WriteExpress Rhymer / Phonetic Finder ver. 2003 || ◎ || ○ || Professional linguistic tool for poets and songwriters. Includes a phonetic search engine to find rhymes and sounds based on pronunciation rather than spelling.
+|}
+
+== 6.3 Creative & Logic Learning ==
+{| class="wikitable" border="1"
+! Title/Version !! Runs? !! Functional? !! Additional Information
+|-
+| Hot Potatoes v4.1 || ○ || ○ || Suite for creating interactive web-based quizzes. Note: Requires forced x86 install.
+|}
+
+== 6.4 Home & Wellness ==
+{| class="wikitable" border="1"
+! Title/Version !! Runs? !! Functional? !! Additional Information
+|-
+| Alarm Clock v2.11 (Hudson) || ◎ || ○ || Taskbar utility by Saltwell Software. Supports per-alarm custom sounds and program execution; includes a countdown timer for registered users.
+|-
+| Clementime v1.5 || ◎ || ○ || Simple Windows stopwatch by Eric Schreiber. Updated for Windows Vista/7 themes; includes snap-to-edge and multi-screen support.
+|-
+| DarkAdapted v1.0.6 || ◎ || ○ || Early blue-light/gamma filter for monitors.
+|-
+| Egg Timer v1.0 || ◎ || ○ || Simple countdown timer.
+|-
+| Laughing Bird Restaurant v2.0 || ◎ || ○ || Specialized menu and restaurant management utility.
+|-
+| Now You're Cooking v5.19 (Trial) || ◎ || ○ || Professional recipe and meal management suite.
+|-
+| StopWatch v1.0 (Dougherty) || ◎ || ○ || Clinical stopwatch designed for psychological testing. Features easy one-key operation and displays total time in seconds.
+|-
+| StopWatch v1.01 (BTT Software) || ◎ || ○ || Minimalist digital stopwatch for desktop.
+|-
+| Timer v1.0 (Keir) || ◎ || ○ || Millisecond-accurate timer. Supports global hotkeys, "Always on Top" mode, and command-line automation (/go).
+|-
+| Workpace v2.4c || ◎ || ○ || Ergonomic break reminder and RSI prevention tool.
+|-
+| Workrave || ◎ || ○ || Open-source tool to prevent Repetitive Strain Injury (RSI).
+|}
+
+== 6.5 Esoterica & Novelty ==
+{| class="wikitable" border="1"
+! Title/Version !! Runs? !! Functional? !! Additional Information
+|-
+| Eightball 95 || ◎ || ○ || Digital Magic 8-Ball that lives on the system tray. Hover over the 8-ball icon to get an answer.
+|-
+| Felix I || ◎ || ○ || Interactive desktop cat.
+|-
+| I-Ching Insider v2.0 (Trial) || ◎ || ○ || I-Ching divination software.
+|-
+| The Love Calculator v1.0 || ◎ || ○ || Digital relationship probability tester by Thijs Kinkhorst and Matthijs Sypkens Smit. Includes a "/16" command switch for low-color displays and a hidden cheat mode.
+|-
+| Numerology Healing Tones || ◎ || ○ || Generates soothing tones based on numerology.
+|-
+| WinFortune v1.0 || ◎ || ○ || Unix-style "Fortune" cookie generator by Dan Finkelstein. Uses classic fortune data files; includes a "-noapp" command-line switch for silent startup execution. '''Notes:''' Requires VB4 runtime.
+|}
+
+= 7. Internet & Connectivity =
+
+== 7.1 Browsers & Web Surfing ==
+{| class="wikitable" border="1"
+! Title/Version !! Runs? !! Functional? !! Additional Information
+|-
+| Netscape v4.80 || ○ || ○ || The final classic Netscape browser. '''Note:''' Requires forced x86 installation.
+|-
+| Off By One v3.5.d || ◎ || ○ || Ultra-lightweight, zero-dependency browser.
+|-
+| Opera v7.54u2 || ◎ || ○ || High-performance browser suite. '''Note:''' Versions 8.x+ trigger a "USER.EXE: invalid NT image" error during setup that can be safely ignored. v9.64 requires significantly more RAM and warns about Msimg32.dll.
+|}
+
+== 7.2 File Transfer & FTP ==
+{| class="wikitable" border="1"
+! Title/Version !! Runs? !! Functional? !! Additional Information
+|-
+| RFtp v0.99 || ◎ || ○ || Simple, fast FTP client.
+|-
+| WS FTP LE v5.08 || ◎ || ○ || The industry standard legacy FTP client.
+|-
+| Windows Sockets FTP Client Application  v95.11.12 || ◎ || ○ || Low-level WinSock FTP utility.
+|}
+
+== 7.3 Chat & Terminal ==
+{| class="wikitable" border="1"
+! Title/Version !! Runs? !! Functional? !! Additional Information
+|-
+| MUSHclient / Muckclient || ◎ || ○ || Specialized clients for MUDs/MUSHes.
+|-
+| PuTTY v0.52 || ◎ || ○ || Essential SSH and Telnet client.
+|-
+| Zmud v6.40 || ◎ || ○ || Powerful MUD client with scripting.
+|-
+| mIRC v6.35 || ◎ || ○ || The most popular IRC client for Windows.
+|}
+
+== 7.4 Servers & Networking ==
+{| class="wikitable" border="1"
+! Title/Version !! Runs? !! Functional? !! Additional Information
+|-
+| Sharewatch v1.0 || ◎ || ○ || Monitors network shares and connections.
+|-
+| Xitami v2.5b4 || ◎ || ○ || Ultra-portable, high-speed web server.
 |}
